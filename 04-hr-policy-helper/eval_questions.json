@@ -1,0 +1,14 @@
+[
+ {"q": "Can I roll over unused vacation days to next year?", "must_contain": "carry forward up to 6"},
+ {"q": "How much is the internet allowance?", "must_contain": "₹1,500 per month"},
+ {"q": "What's the hotel limit for a night in Mumbai?", "must_contain": "₹6,000 per night in metro"},
+ {"q": "My grandmother passed away. How many days off do I get?", "must_contain": "5 days of paid bereavement"},
+ {"q": "Do I need a doctor's note when I'm sick?", "must_contain": "doctor's certificate"},
+ {"q": "Can I work from Dubai for two weeks?", "must_contain": "outside India is not allowed"},
+ {"q": "How long is my notice period if I resign?", "must_contain": "notice period is 60 days"},
+ {"q": "Is Diwali a holiday?", "must_contain": "Diwali (8 Nov)"},
+ {"q": "Do I get paid for unused leave when I quit?", "must_contain": "up to 30 days is paid out"},
+ {"q": "How much can I spend on food per day on a work trip?", "must_contain": "per diem of ₹2,500"},
+ {"q": "What's the per diem?", "must_contain": "per diem of ₹2,500"},
+ {"q": "How many days of paternity leave do dads get?", "must_contain": "10 working days of paid paternity"}
+]
